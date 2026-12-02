@@ -1,6 +1,6 @@
 # RI5CY + NPU-16: RISC-V Edge AI Inference Accelerator
 
-A tightly-coupled 16×16 MAC coprocessor with strided DMA, integrated with the RI5CY RISC-V core for accelerated INT8 neural network inference. Built for the **SanDisk Hackathon 2026**.
+A tightly-coupled 16×16 MAC coprocessor with strided DMA, integrated with the RI5CY RISC-V core for accelerated INT8 neural network inference.
 
 ---
 
@@ -144,4 +144,4 @@ NPU coprocessor and system integration code are original work developed for the 
 |-----------|---------|
 | RI5CY core (`riscv_core.sv` and related) | SolderPad License v0.51 |
 | Verilator model modifications | GNU GPL v3.0 |
-| NPU coprocessor, DMA, MAC array, top-level | SanDisk Hackathon 2026 — All Rights Reserved |
+| NPU coprocessor, DMA, MAC array, top-level |
